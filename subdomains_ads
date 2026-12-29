@@ -27,6 +27,7 @@
 ||ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com^
 ||ad-host-backup-asia.s3.ap-southeast-1.amazonaws.com^
 ||ad-host-backup-europe.oss-eu-central-1.aliyuncs.com^
+||adjust.net.in^
 ||adm.admixer.com^
 ||ad.mail.ru^
 ||ad.parkvv.com^
@@ -103,6 +104,7 @@
 ||adservice.google.co.uk^
 ||adservice.google.fi^
 ||adservice.google.ru^
+||adskeeper.co.uk^
 ||ads.nextdoor.com^
 ||ads.pinterest.com^
 ||ads.securityweek.com^
@@ -117,6 +119,7 @@
 ||ads.twitter.com^
 ||ads.us.nextdoor.com^
 ||adtago.s3.amazonaws.com^
+||adtarget.com.tr^
 ||advertising.a2z.com^
 ||advertising.amazon.dev^
 ||advertising-cdn.walmart.com.akadns.net^
@@ -406,7 +409,9 @@
 ||c2shb.pubgw.yahoo.com^
 ||c2shb.ssp.yahoo.com^
 ||calvera-telemetry.polaris.me^
+||campaigns.cyberinsider.com^
 ||campaigns.movavi.io^
+||captify.co.uk^
 ||capture.condenastdigital.com^
 ||card-frl.capitalone.com^
 ||card-frw.capitalone.com^
@@ -611,6 +616,7 @@
 ||fr-tracking.nextdoor.com^
 ||fundingchoicesmessages.google.com^
 ||fxgate.baidu.com^
+||gatorleads.co.uk^
 ||gc.newsweek.com^
 ||gecko-sg.byteoversea.com^
 ||gecko-sg.byteoversea.com.edgesuite.net^
@@ -641,6 +647,7 @@
 ||goto.target.com^
 ||goto.walmart.com^
 ||g.pcmag.com^
+||grapeshot.co.uk^
 ||gurgle.ign.com^
 ||gurgle.pcmag.com^
 ||gurgle.retailmenot.com^
@@ -652,6 +659,7 @@
 ||hqmetrics.sony.com^
 ||https.web.diagnostic.networking.aws.dev^
 ||hub.firestonecompleteautocare.com^
+||huqindustries.co.uk^
 ||hz-telemetry.adobe.io^
 ||iadsdk.apple.com^
 ||ichnaea.dradis.netflix.com^
@@ -726,6 +734,7 @@
 ||mads.dailymail.co.uk^
 ||mail-ads.google.com^
 ||marketing.cyberdefensemediagroup.com^
+||marketo.co.uk^
 ||matomo.ext.icrc.org^
 ||mbox.wegmans.com^
 ||mc.yandex.by^
@@ -825,6 +834,7 @@
 ||metrics.napaonline.com^
 ||metrics.nascar.com^
 ||metrics.nba.com^
+||metrics.news.com.au^
 ||metrics.nfl.com^
 ||metrics.nintendo.com^
 ||metrics.nvidia.com^
@@ -852,6 +862,7 @@
 ||metrics.smartmove.us^
 ||metrics.solarwinds.com^
 ||metrics.southwest.com^
+||metrics.ssga.com^
 ||metrics.staples.com^
 ||metrics.statefarm.com^
 ||metrics.statnews.com^
@@ -885,6 +896,7 @@
 ||metric.trulia.com^
 ||metrika.yandex.ru^
 ||metrix.ancestry.com^
+||microad.co.jp^
 ||m-id.ls.glanceapis.com^
 ||minerva.devices.a2z.com^
 ||minerva.healthcentral.com^
@@ -1175,6 +1187,7 @@
 ||smetrics.smartmove.us^
 ||smetrics.solarwinds.com^
 ||smetrics.southwest.com^
+||smetrics.ssga.com^
 ||smetrics.staples.com^
 ||smetrics.statefarm.com^
 ||smetrics.statnews.com^
@@ -1440,6 +1453,7 @@
 ||wetfs.global-1.telemetry.insights.video.a2z.com^
 ||win-extension.femetrics.grammarly.io^
 ||wix-engage-visitors-prod-14-new.firebaseapp.com^
+||wowanalytics.co.uk^
 ||wtb-tag.mikmak.ai^
 ||ww11.kohls.com^
 ||ww8.kohls.com^
